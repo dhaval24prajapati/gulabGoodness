@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="keywords" content="OLDME,FAMILY TREE,FAMILY HEALTH RECORD,TREE MAKER,GENEALOGY,ANCESTRY,PERSONAL HEALTH RECORD">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- <link rel="shortcut icon"  href="images/favicon.ico"> -->
+<title>Gulab Goodness</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<!-- header start -->
+<div class="body-main"> 
+  <!-- header start -->
+  <header>
+    <div class="container">
+      <div class="row">
+        <div class="drop-top"></div>
+        <nav class="navbar navbar-expand-md navbar-light"> <a class="navbar-brand" href="#"><img src="images/logo.png" alt=""></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ">
+              <li class="nav-item active"><a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#">story</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">product</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Process</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">shop</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">contact</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!-- header end --> 
+  
+  <!-- mid start -->
+  <div class="mid">
+    <section>
+      <div class="container">
+        <div class="row"> 
+          <!-- product name start-->
+          <div class="col-lg-8 col-md-12">
+            <ul class="proName-ul">
+              <li class="ground-nut">
+                    <a href="JavaScript:Void(0);" class="ground_nut_lnk active-link">Ground Nut
+                        <div class="img"></div>
+                    </a>
+              </li>
+              <li class="mustard">
+                    <a href="JavaScript:Void(0);" class="mustard_lnk">Mustard
+                        <div class="img"></div>
+                    </a>
+              </li>
+              <li class="coconut"><a href="JavaScript:Void(0);" >Coconut
+                <div class="img"></div>
+                </a></li>
+              <li class="sesame"><a href="JavaScript:Void(0);" >Sesame
+                <div class="img"></div>
+                </a></li>
+              <li class="evc"><a href="JavaScript:Void(0);" ><span>Extra Virgin</span>Coconut
+                <div class="img"></div>
+                </a></li>
+            </ul>
+          </div>
+          <!-- product name end--> 
+          
+          <!-- discover your start -->
+          <div class="col-lg-4 col-md-12">
+            <div class="discover-your">
+              <div class="dy-title">discover <br>
+                your <span>goodness</span></div>
+              <div class="with-our">with our primium range of products cold pressed oil </div>
+            </div>
+            <!-- drop start -->
+            <div class="drop-animation">
+              <div class="drop"></div>
+            </div>
+            <!-- drop end --> 
+          </div>
+          <!-- discover your end --> 
+        </div>
+      </div>    
+          
+      <!-- waves start --> 
+      
+      <!-- waves end --> 
+      
+    </section>
+  </div>
+  <!-- mid end --> 
+  
+  <!-- footer start -->
+  <footer class="ground-nut-foo-bg ">
+    <div class="waveWrapperInner">
+      <div class="wave wave_middle"></div>
+      <div class="wave wave_bottom"></div>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="copyright">Copyright © 2016 All rights reserved</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- footer end --> 
+  
+</div>
+<script type="text/javascript" src="js/jquery.min.js"></script> 
+<script type="text/javascript" src="js/popper.min.js"></script> 
+<script type="text/javascript" src="js/bootstrap.min.js"></script> 
+<script type="text/javascript" src="js/moment.js"></script>
+
+<script>
+
+
+    $(document).ready(function(){
+      $('.proName-ul li a').click(function(){
+          $('.proName-ul li a').removeClass("active-link");
+          $(this).addClass("active-link");
+
+          if ( $('.ground-nut a').hasClass('active-link') ) {
+            $('body').toggleClass('ground-nut');
+          } 
+
+          if ( $('.mustard a').hasClass('active-link') ) {
+            $('body').toggleClass('mustard');
+          } 
+
+          if ( $('.coconut a').hasClass('active-link') ) {
+            $('body').toggleClass('coconut');
+          } 
+
+          if ( $('.sesame a').hasClass('active-link') ) {
+            $('body').toggleClass('sesame');
+          } 
+          if ( $('.evc a').hasClass('active-link') ) {
+            $('body').toggleClass('evc');
+          } 
+
+      });
+
+    
+    });
+</script>
+</body>
+</html>
